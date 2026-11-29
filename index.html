@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Vault</title>
-<!-- Vault V4.8（離線優先；V4.8：戶口 C 計入 Personal-bank 流水，並重錨 設定期初結餘_Personal-bank；V4.7：換 App icon（Option C）；V4.6：資產圖所選帳戶合計（大數字／金線／Y 軸跟 filter pills）；V4.5：全 App 深色交易終端配色、顯示層去掉全部 emoji（含類別）、資產按月／按年改多帳戶堆疊柱＋總財富金線同即時觸控掃讀；V4.4：資產按月／按年互動圖、專業配色、去掉介面 emoji、全 App 統一 US$/HK$ 前綴、刪走各頁長篇說明；V4.3：投資頁整理（明細收合、統一 US$/HK$、每單交易篩選統計）；V4.2：優惠／卡券當收入計入已實現同市值；V4.1：投資頁已實現／市值開關（股票ETF每日收市價，結單市值優先；期權兩邊都只計已實現；MMF 快照；股息淨預扣稅；每單交易 FIFO）；V4.0／V3.20：投資頁（Trade Log 已實現盈虧時間線；Personal-investment 加 FIFO P&L HKD；Retirement-investment 唔計賺蝕）；V3.19：每月預算（已使／仲剩／超支／每日可用）只計 A 戶口；V3.18：總覽加戶口剔選（A／B／C／D／F），只計剔咗嘅戶口；V3.17：資產頁移除 Retirement-bank 7 月底綠色備註；V3.16：修正期初日期 Date locale 令資產頁跳過全部轉帳／流水；Personal-bank 期初 −4.97＝今日 −1,322.24；按月／按年趨勢圖覆蓋五帳戶＋總財富；升版強制重拉 getData；V3.15：資產頁移除 C 待還 vs 749.33 ⚠️ 提示（C 985 已確認正確）；V3.14：轉帳四類型篩選（每月收入供款／投資轉帳／Year End 支出／其他）＋備註；轉帳表單改類型掣；舊轉帳 display-only 對應；V3.13：轉帳畫面完全收埋 A–F 帳戶揀選（修正 hidden 被 CSS 蓋過）；V3.12：資產負債表五帳戶 Personal-bank／Personal-investment／Retirement-bank／Retirement-investment／Year End＋C−D；紀錄分 收支／轉帳；轉帳🔁灰階 From→To；C 待還徽章；V3.11：帳戶 Transfer（唔計支出／收入；主記錄列表唔顯示；轉帳畫面下列出轉帳記錄可改刪）；Sheet 加「轉入帳戶」欄；V3.10：記帳／修改畫面嘅帳戶揀選（A／B／C／D／F）移到 支出／收入 正下面；V3.9：記錄列表加戶口篩選；V3.8：加帳戶 F；V3.7：記錄列表項目名完整顯示＋「顯示更多」；V3.6：記錄列表日期加年份；V3.5：底欄「記帳」；V3.4：項目輸入建議；V3.3：帳戶 A／B／C／D；V3.2／V3.1：總覽）：靜態檔（GitHub Pages 等）+ IndexedDB + 背景同步 Apps Script JSON API -->
+<!-- Vault V4.9（離線優先；V4.9：投資頁每單交易改用 Trade Log 真正 round trip（成本、入場／出場均價、賺蝕 US$／HK$、回報率、持倉時間）；V4.8：戶口 C 計入 Personal-bank 流水，並重錨 設定期初結餘_Personal-bank；V4.7：換 App icon（Option C）；V4.6：資產圖所選帳戶合計（大數字／金線／Y 軸跟 filter pills）；V4.5：全 App 深色交易終端配色、顯示層去掉全部 emoji（含類別）、資產按月／按年改多帳戶堆疊柱＋總財富金線同即時觸控掃讀；V4.4：資產按月／按年互動圖、專業配色、去掉介面 emoji、全 App 統一 US$/HK$ 前綴、刪走各頁長篇說明；V4.3：投資頁整理（明細收合、統一 US$/HK$、每單交易篩選統計）；V4.2：優惠／卡券當收入計入已實現同市值；V4.1：投資頁已實現／市值開關（股票ETF每日收市價，結單市值優先；期權兩邊都只計已實現；MMF 快照；股息淨預扣稅；每單交易 FIFO）；V4.0／V3.20：投資頁（Trade Log 已實現盈虧時間線；Personal-investment 加 FIFO P&L HKD；Retirement-investment 唔計賺蝕）；V3.19：每月預算（已使／仲剩／超支／每日可用）只計 A 戶口；V3.18：總覽加戶口剔選（A／B／C／D／F），只計剔咗嘅戶口；V3.17：資產頁移除 Retirement-bank 7 月底綠色備註；V3.16：修正期初日期 Date locale 令資產頁跳過全部轉帳／流水；Personal-bank 期初 −4.97＝今日 −1,322.24；按月／按年趨勢圖覆蓋五帳戶＋總財富；升版強制重拉 getData；V3.15：資產頁移除 C 待還 vs 749.33 ⚠️ 提示（C 985 已確認正確）；V3.14：轉帳四類型篩選（每月收入供款／投資轉帳／Year End 支出／其他）＋備註；轉帳表單改類型掣；舊轉帳 display-only 對應；V3.13：轉帳畫面完全收埋 A–F 帳戶揀選（修正 hidden 被 CSS 蓋過）；V3.12：資產負債表五帳戶 Personal-bank／Personal-investment／Retirement-bank／Retirement-investment／Year End＋C−D；紀錄分 收支／轉帳；轉帳🔁灰階 From→To；C 待還徽章；V3.11：帳戶 Transfer（唔計支出／收入；主記錄列表唔顯示；轉帳畫面下列出轉帳記錄可改刪）；Sheet 加「轉入帳戶」欄；V3.10：記帳／修改畫面嘅帳戶揀選（A／B／C／D／F）移到 支出／收入 正下面；V3.9：記錄列表加戶口篩選；V3.8：加帳戶 F；V3.7：記錄列表項目名完整顯示＋「顯示更多」；V3.6：記錄列表日期加年份；V3.5：底欄「記帳」；V3.4：項目輸入建議；V3.3：帳戶 A／B／C／D；V3.2／V3.1：總覽）：靜態檔（GitHub Pages 等）+ IndexedDB + 背景同步 Apps Script JSON API -->
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0B0E14">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png?v=4.7">
@@ -300,6 +300,10 @@ header{display:flex;align-items:flex-start;justify-content:space-between;gap:10p
 .inv-tr{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.4}
 .inv-tr .row{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
 .inv-tr .meta{font-size:11px;color:var(--sub);margin-top:2px}
+.inv-kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}
+.inv-kv div{background:var(--elev);border-radius:8px;padding:5px 7px;min-width:0}
+.inv-kv .k{font-size:10px;color:var(--sub)}
+.inv-kv .v{font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .inv-open{background:var(--elev);border-radius:10px;padding:8px 10px;margin:6px 0}
 .inv-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:8px;padding:6px 0;border:0;background:none;color:var(--brand);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .inv-detail{margin-top:4px;padding-top:8px;border-top:1px solid var(--line)}
@@ -397,7 +401,7 @@ header{display:flex;align-items:flex-start;justify-content:space-between;gap:10p
 const PERF = window.__vaultPerf = { taps: [], boot: {} };
 const ACCTS = ['A','B','C','D','F'];   // V3.8：加 F（爸爸扣賬卡・Finland exchange）                       // V3.3：帳戶（舊記錄冇 acct = A）
 const ASSET_ACCTS = ['Personal-bank','Personal-investment','Retirement-bank','Retirement-investment','Year End'];  // V3.11：總資產帳戶（轉帳 From／To）
-const APP_VERSION = 'V4.8';
+const APP_VERSION = 'V4.9';
 /* V3.14：轉帳類型（存做 項目 item；類別 cat 仍係「轉帳」） */
 const XFER_CATS = [
   {id:'每月收入供款', zh:'每月收入供款', en:'Monthly contribution', icon:'📥'},
@@ -1963,6 +1967,16 @@ function invQtyTxt(r){
   const txt = Number.isFinite(n) ? (Math.abs(n % 1) < 1e-9 ? String(Math.round(Math.abs(n))) : String(Math.abs(n))) : String(q);
   return (r.instrument_type === 'option') ? (txt + ' 張') : (txt + ' 股');
 }
+function invPx(n, ccy){
+  const v = Number(n);
+  if (n === null || n === undefined || n === '' || !Number.isFinite(v)) return '—';
+  const prefix = ccy === 'HKD' ? 'HK$' : 'US$';
+  return prefix + ' ' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 4 });
+}
+function invClock(iso){
+  const m = String(iso || '').match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/);
+  return m ? (m[1] + ' ' + m[2]) : (investHelDateSafe(iso) || '');
+}
 function invPartsRows(inv, mode){
   const days = (mode === 'mtm') ? (inv.dailyMtm || []) : (inv.dailyRealized || inv.daily || []);
   const p = ((days.length ? days[days.length - 1] : null) || {}).parts || {};
@@ -2152,16 +2166,29 @@ function renderInv(){
       const hold = invHoldShort(invHoldSecs(r), r.holding_human || '');
       const od = investHelDateSafe(r.open_time_helsinki);
       const cd = investHelDateSafe(r.close_time_helsinki);
-      const dates = isOpen ? (`開倉 ${esc(od || '')} · ${esc(hold)}`) : (`${esc(od || '')} → ${esc(cd || '')} · ${esc(hold)}`);
+      const dates = isOpen ? (`開倉 ${esc(od || '')} · ${esc(hold)}`) : (`${esc(invClock(r.open_time_helsinki))} → ${esc(invClock(r.close_time_helsinki))}`);
       const badge = `<span class="inv-badge${isOpt?' opt':''}">${isOpt?'期權':'股票'}</span>`;
       const qty = invQtyTxt(r);
       const pctCls = !Number.isFinite(Number(pct)) ? '' : (Number(pct) >= 0 ? 'inv-pos' : 'inv-neg');
       const pctTxt = !Number.isFinite(Number(pct)) ? '' : `<span class="inv-pct ${pctCls}">${Number(pct)>0?'+':''}${Number(pct).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}%</span>`;
+      const ccy = r.currency === 'HKD' ? 'HKD' : 'USD';
+      const tripNo = String(r.round_trip_id || '').match(/#(\d+)$/);
+      const reEntry = tripNo && Number(tripNo[1]) > 1 ? ` <span class="meta">#${tripNo[1]}</span>` : '';
+      const optName = isOpt && r.instrument_name && r.instrument_name !== r.ticker ? `<div class="meta">${esc(r.instrument_name)}</div>` : '';
+      const hasCost = r.cost_usd !== null && r.cost_usd !== undefined && Number.isFinite(Number(r.cost_usd));
+      const kv = isOpen ? '' : `<div class="inv-kv">
+          <div><div class="k">成本</div><div class="v">${hasCost ? invMoney(r.cost_usd, ccy, false) : '—'}</div></div>
+          <div><div class="k">入場均價</div><div class="v">${invPx(r.avg_open, ccy)}</div></div>
+          <div><div class="k">出場均價</div><div class="v">${invPx(r.avg_close, ccy)}</div></div>
+        </div>`;
       return `<div class="inv-tr${isOpen?' inv-open':''}">
-        <div class="row"><div><b>${esc(r.ticker)}</b> ${badge}${isOpen ? ' <span class="meta">未平倉</span>' : ''}
+        <div class="row"><div><b>${esc(r.ticker)}</b> ${badge}${reEntry}${isOpen ? ' <span class="meta">未平倉</span>' : ''}
+          ${optName}
           <div class="meta">${[qty, pctTxt].filter(Boolean).join(' · ')}</div>
           <div class="meta">${dates}</div>
+          ${isOpen ? '' : `<div class="meta">持倉 ${esc(hold)}</div>`}
         </div><div>${pnl}</div></div>
+        ${kv}
       </div>`;
     };
     body = `<div class="card"><p class="label">每單交易</p>
