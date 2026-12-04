@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Vault</title>
-<!-- Vault V4.10（離線優先；V4.10：資產頁 Personal-investment 改用每日市值（結單資產淨值 − 出入金，結單之間用富途每日賺蝕），唔再淨係已實現；Retirement-investment 照舊唔計賺蝕；V4.9：投資頁每單交易改用 Trade Log 真正 round trip（成本、入場／出場均價、賺蝕 US$／HK$、回報率、持倉時間）；V4.8：戶口 C 計入 Personal-bank 流水，並重錨 設定期初結餘_Personal-bank；V4.7：換 App icon（Option C）；V4.6：資產圖所選帳戶合計（大數字／金線／Y 軸跟 filter pills）；V4.5：全 App 深色交易終端配色、顯示層去掉全部 emoji（含類別）、資產按月／按年改多帳戶堆疊柱＋總財富金線同即時觸控掃讀；V4.4：資產按月／按年互動圖、專業配色、去掉介面 emoji、全 App 統一 US$/HK$ 前綴、刪走各頁長篇說明；V4.3：投資頁整理（明細收合、統一 US$/HK$、每單交易篩選統計）；V4.2：優惠／卡券當收入計入已實現同市值；V4.1：投資頁已實現／市值開關（股票ETF每日收市價，結單市值優先；期權兩邊都只計已實現；MMF 快照；股息淨預扣稅；每單交易 FIFO）；V4.0／V3.20：投資頁（Trade Log 已實現盈虧時間線；Personal-investment 加 FIFO P&L HKD；Retirement-investment 唔計賺蝕）；V3.19：每月預算（已使／仲剩／超支／每日可用）只計 A 戶口；V3.18：總覽加戶口剔選（A／B／C／D／F），只計剔咗嘅戶口；V3.17：資產頁移除 Retirement-bank 7 月底綠色備註；V3.16：修正期初日期 Date locale 令資產頁跳過全部轉帳／流水；Personal-bank 期初 −4.97＝今日 −1,322.24；按月／按年趨勢圖覆蓋五帳戶＋總財富；升版強制重拉 getData；V3.15：資產頁移除 C 待還 vs 749.33 ⚠️ 提示（C 985 已確認正確）；V3.14：轉帳四類型篩選（每月收入供款／投資轉帳／Year End 支出／其他）＋備註；轉帳表單改類型掣；舊轉帳 display-only 對應；V3.13：轉帳畫面完全收埋 A–F 帳戶揀選（修正 hidden 被 CSS 蓋過）；V3.12：資產負債表五帳戶 Personal-bank／Personal-investment／Retirement-bank／Retirement-investment／Year End＋C−D；紀錄分 收支／轉帳；轉帳🔁灰階 From→To；C 待還徽章；V3.11：帳戶 Transfer（唔計支出／收入；主記錄列表唔顯示；轉帳畫面下列出轉帳記錄可改刪）；Sheet 加「轉入帳戶」欄；V3.10：記帳／修改畫面嘅帳戶揀選（A／B／C／D／F）移到 支出／收入 正下面；V3.9：記錄列表加戶口篩選；V3.8：加帳戶 F；V3.7：記錄列表項目名完整顯示＋「顯示更多」；V3.6：記錄列表日期加年份；V3.5：底欄「記帳」；V3.4：項目輸入建議；V3.3：帳戶 A／B／C／D；V3.2／V3.1：總覽）：靜態檔（GitHub Pages 等）+ IndexedDB + 背景同步 Apps Script JSON API -->
+<!-- Vault V4.11（離線優先；V4.11：修記帳項目建議撳完穿咗去後面類別掣；V4.10：資產頁 Personal-investment 改用每日市值（結單資產淨值 − 出入金，結單之間用富途每日賺蝕），唔再淨係已實現；Retirement-investment 照舊唔計賺蝕；V4.9：投資頁每單交易改用 Trade Log 真正 round trip（成本、入場／出場均價、賺蝕 US$／HK$、回報率、持倉時間）；V4.8：戶口 C 計入 Personal-bank 流水，並重錨 設定期初結餘_Personal-bank；V4.7：換 App icon（Option C）；V4.6：資產圖所選帳戶合計（大數字／金線／Y 軸跟 filter pills）；V4.5：全 App 深色交易終端配色、顯示層去掉全部 emoji（含類別）、資產按月／按年改多帳戶堆疊柱＋總財富金線同即時觸控掃讀；V4.4：資產按月／按年互動圖、專業配色、去掉介面 emoji、全 App 統一 US$/HK$ 前綴、刪走各頁長篇說明；V4.3：投資頁整理（明細收合、統一 US$/HK$、每單交易篩選統計）；V4.2：優惠／卡券當收入計入已實現同市值；V4.1：投資頁已實現／市值開關（股票ETF每日收市價，結單市值優先；期權兩邊都只計已實現；MMF 快照；股息淨預扣稅；每單交易 FIFO）；V4.0／V3.20：投資頁（Trade Log 已實現盈虧時間線；Personal-investment 加 FIFO P&L HKD；Retirement-investment 唔計賺蝕）；V3.19：每月預算（已使／仲剩／超支／每日可用）只計 A 戶口；V3.18：總覽加戶口剔選（A／B／C／D／F），只計剔咗嘅戶口；V3.17：資產頁移除 Retirement-bank 7 月底綠色備註；V3.16：修正期初日期 Date locale 令資產頁跳過全部轉帳／流水；Personal-bank 期初 −4.97＝今日 −1,322.24；按月／按年趨勢圖覆蓋五帳戶＋總財富；升版強制重拉 getData；V3.15：資產頁移除 C 待還 vs 749.33 ⚠️ 提示（C 985 已確認正確）；V3.14：轉帳四類型篩選（每月收入供款／投資轉帳／Year End 支出／其他）＋備註；轉帳表單改類型掣；舊轉帳 display-only 對應；V3.13：轉帳畫面完全收埋 A–F 帳戶揀選（修正 hidden 被 CSS 蓋過）；V3.12：資產負債表五帳戶 Personal-bank／Personal-investment／Retirement-bank／Retirement-investment／Year End＋C−D；紀錄分 收支／轉帳；轉帳🔁灰階 From→To；C 待還徽章；V3.11：帳戶 Transfer（唔計支出／收入；主記錄列表唔顯示；轉帳畫面下列出轉帳記錄可改刪）；Sheet 加「轉入帳戶」欄；V3.10：記帳／修改畫面嘅帳戶揀選（A／B／C／D／F）移到 支出／收入 正下面；V3.9：記錄列表加戶口篩選；V3.8：加帳戶 F；V3.7：記錄列表項目名完整顯示＋「顯示更多」；V3.6：記錄列表日期加年份；V3.5：底欄「記帳」；V3.4：項目輸入建議；V3.3：帳戶 A／B／C／D；V3.2／V3.1：總覽）：靜態檔（GitHub Pages 等）+ IndexedDB + 背景同步 Apps Script JSON API -->
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0B0E14">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png?v=4.7">
@@ -401,7 +401,7 @@ header{display:flex;align-items:flex-start;justify-content:space-between;gap:10p
 const PERF = window.__vaultPerf = { taps: [], boot: {} };
 const ACCTS = ['A','B','C','D','F'];   // V3.8：加 F（爸爸扣賬卡・Finland exchange）                       // V3.3：帳戶（舊記錄冇 acct = A）
 const ASSET_ACCTS = ['Personal-bank','Personal-investment','Retirement-bank','Retirement-investment','Year End'];  // V3.11：總資產帳戶（轉帳 From／To）
-const APP_VERSION = 'V4.10';
+const APP_VERSION = 'V4.11';
 /* V3.14：轉帳類型（存做 項目 item；類別 cat 仍係「轉帳」） */
 const XFER_CATS = [
   {id:'每月收入供款', zh:'每月收入供款', en:'Monthly contribution', icon:'📥'},
@@ -652,19 +652,31 @@ function bindItemSuggest(prefix, state){
     const go = () => { dd.classList.remove('on'); dd.hidden = true; dd.innerHTML = ''; open = false; };
     if (force) go(); else hideT = setTimeout(go, 180);          // 留少少時間俾 pointerdown 揀建議
   };
-  const pick = t => { inp.value = t; hide(true); try { inp.focus(); } catch(x){} };
-  inp.addEventListener('focus', () => { clearTimeout(hideT); refresh(); });
+  const recentlyPicked = () => Date.now() - (state._itemPickAt || 0) < 400;
+  const pick = t => {
+    inp.value = t;
+    state._itemPickAt = Date.now();
+    // 唔即刻收起：iPhone 會喺 list 消失之後把 click 打落後面嘅類別掣
+    clearTimeout(hideT);
+    hideT = setTimeout(() => hide(true), 350);
+    try { inp.focus(); } catch(x){}
+  };
+  inp.addEventListener('focus', () => { if (recentlyPicked()) return; clearTimeout(hideT); refresh(); });
   inp.addEventListener('input', refresh);
   inp.addEventListener('keydown', ev => { if (ev.key === 'Escape') { hide(true); ev.preventDefault(); } });
-  inp.addEventListener('blur', () => hide(false));
-  // pointerdown／mousedown：喺 blur 之前攞住，iPhone Safari 唔會食咗一下
+  inp.addEventListener('blur', () => { if (!recentlyPicked()) hide(false); });
+  // pointerdown／mousedown／touchstart：喺 blur 之前攞住；click 都攔，以免合成 click 穿去後面類別掣
   const onPick = ev => {
     const b = ev.target.closest('[data-i]'); if (!b || !dd.contains(b)) return;
     ev.preventDefault(); ev.stopPropagation();
+    if (typeof ev.stopImmediatePropagation === 'function') ev.stopImmediatePropagation();
+    if (ev.type === 'click') return;                            // pointerdown 已經揀咗，呢下係剩低嘅 click
     pick(items[Number(b.dataset.i)] || b.textContent);
   };
   dd.addEventListener('pointerdown', onPick);
   dd.addEventListener('mousedown', onPick);
+  dd.addEventListener('touchstart', onPick, { passive: false });
+  dd.addEventListener('click', onPick);
   // 類別／類型轉咗：如果輸入框喺 focus 就即刻更新建議
   state._itemRefresh = refresh;
   state._itemHide = () => hide(true);
@@ -804,6 +816,7 @@ function bindForm(prefix, state){
   $(prefix+'amount').oninput = () => fxHint(prefix, state);
   loadRate(prefix, state);
   $(prefix+'cats').onclick = ev => {
+    if (Date.now() - (state._itemPickAt || 0) < 400) { ev.preventDefault(); ev.stopPropagation(); return; }
     if (ev.target.closest('[data-addcat]')) return openAddCat(state.type, name => { state.cat = name; renderCats(prefix, state); if (state._itemRefresh) state._itemRefresh(); });
     const b = ev.target.closest('[data-cat]'); if(!b) return;
     state.cat = b.dataset.cat; [...$(prefix+'cats').children].forEach(x => x.classList.toggle('on', x===b));
